@@ -4034,3 +4034,68 @@ document scrollbar width	Wide	Szeroki
 	Snap	Przyciąganie
 	Snap to grid	Przyciągaj do siatki
 	Snapshot area	Obszar migawki
+	Special:	Specjalny:
+	Split by	Podziel według
+	Split view documents	Dokumenty w widoku podzielonym
+	Start number	Numer początkowy
+	Step to add	Krok do dodania
+	Strategy	Strategia
+	Suffix	Sufiks
+	Supported files	Obsługiwane pliki
+	Switch to List view to change the pages it takes	Przełącz na widok listy, aby zmienić strony pobierane z tego pliku
+	Tab group	Grupa kart
+	Table cells	Komórki tabeli
+	Tag properties	Właściwości znacznika
+	Text box actions	Akcje pola tekstowego
+	The browser's print dialog decides copies, two-sided printing and colour.	O liczbie kopii, druku dwustronnym i kolorze decyduje okno drukowania przeglądarki.
+	The date language can't be used.	Nie można użyć tego języka daty.
+	The date pattern can't be used.	Nie można użyć tego wzorca daty.
+	The dock does not allow that change to this panel	Dok nie pozwala na taką zmianę tego panelu
+	The document refused these properties. Correct them and try again.	Dokument odrzucił te właściwości. Popraw je i spróbuj ponownie.
+	The document's XMP metadata held the redacted text and was removed.	Metadane XMP dokumentu zawierały utajniony tekst i zostały usunięte.
+	The field table could not be added.	Nie udało się dodać tabeli pól.
+	The first page is numbered {label}.	Pierwsza strona otrzyma numer {label}.
+	The number of digits must be from 1 to 12.	Liczba cyfr musi wynosić od 1 do 12.
+	The page can't be previewed	Nie można wyświetlić podglądu strony
+	The photo could not be read.	Nie udało się odczytać zdjęcia.
+	The prefix and suffix can have at most 128 characters, and no # or >>.	Prefiks i sufiks mogą mieć najwyżej 128 znaków i nie mogą zawierać # ani >>.
+	The printer's paper sizes are still being read	Rozmiary papieru drukarki są jeszcze odczytywane
+	The start number must be at least 1.	Numer początkowy musi wynosić co najmniej 1.
+	There is no document to print.	Brak dokumentu do wydrukowania.
+	This document lists no layers to show.	Ten dokument nie ma warstw do wyświetlenia.
+	This field is read-only, so it can't be signed.	To pole jest tylko do odczytu, więc nie można go podpisać.
+	To page	Do strony
+	Toolbar	Pasek narzędzi
+	Top margin	Margines górny
+	Unpin tab	Odepnij kartę
+	Unsupported measurements: {n}	Nieobsługiwane pomiary: {n}
+	Validation	Walidacja
+	Vertical offset from centre	Przesunięcie w pionie od środka
+	Which header and footer:	Który nagłówek i stopka:
+	Working	Przetwarzanie
+	a Type 3 font has no widths, so its glyphs are spaced by their procedures	font Type 3 nie ma szerokości, więc odstępy między glifami wyznaczają ich procedury
+	a colour couldn't be computed, so part of the page is painted in a fallback colour	nie udało się obliczyć koloru, więc część strony ma kolor zastępczy
+	an image's colour table is malformed, so it may be drawn wrongly or not at all	tabela kolorów obrazu jest uszkodzona, więc obraz może zostać narysowany błędnie albo wcale
+	an older header and footer (replaced with all others on those pages)	starszy nagłówek i stopka (zastępowane razem ze wszystkimi innymi na tych stronach)
+	couldn't number {name}: {e}	nie udało się ponumerować {name}: {e}
+	couldn't open {name}: {e}	nie udało się otworzyć {name}: {e}
+	couldn't read {name}: {e}	nie udało się odczytać {name}: {e}
+	part of the content isn't drawn	część zawartości nie jest rysowana
+	the copy {name} would replace an original	kopia {name} zastąpiłaby oryginał
+	the file has no content	plik nie ma zawartości
+	the file says {size}	według pliku {size}
+	the files come to more than {n} MB at {name}	przy {name} pliki przekraczają łącznie {n} MB
+	the new document could not be opened	nie udało się otworzyć nowego dokumentu
+	the numbers run out at {name}	przy {name} kończą się numery
+	to (of {n})	do (z {n})
+	two copies would be named {name}	dwie kopie miałyby nazwę {name}
+	{list} and {last}	{list} i {last}
+	{name} (pinned)	{name} (przypięta)
+	{name} already exists	{name} już istnieje
+	{name} can't be copied into a grid: only text fields and check boxes with one export value can	Nie można skopiować {name} do siatki: można to zrobić tylko z polami tekstowymi i polami wyboru z jedną wartością eksportową
+	{name} has no pages	{name} nie ma stron
+	{name} is password-protected	{name} jest chroniony hasłem
+	{name} is signed, and numbering it would break the signature	{name} jest podpisany, a numeracja naruszyłaby podpis
+	{name}: Click to collapse, right-click to edit	{name}: kliknij, aby zwinąć, kliknij prawym przyciskiem, aby edytować
+	{name}: Click to expand	{name}: kliknij, aby rozwinąć
+	{n} pages have render warnings, page {page} first: {what}.	Ostrzeżenia renderowania na stronach: {n}; pierwsza strona {page}: {what}.
