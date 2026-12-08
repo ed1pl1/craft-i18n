@@ -3956,3 +3956,43 @@ document scrollbar width	Wide	Szeroki
 	Held for a capture	Wstrzymano na czas przechwytywania
 	Highlight Style	Styl podświetlenia
 	Horizontal offset from centre	Przesunięcie w poziomie od środka
+	Image resolution	Rozdzielczość obrazów
+	In a bar at the top	Na pasku u góry
+	In a folder I choose	W wybranym folderze
+	In the rail	Na pasku nawigacji
+	Italic is determined by the selected document font	Kursywa zależy od wybranej czcionki dokumentu
+	Its certificate chains to {} in the trust list “{}”.	Łańcuch jego certyfikatu prowadzi do {} z listy zaufanych „{}”.
+	Its {standard} identification couldn't be kept, so the file no longer says it conforms to {standard}.	Nie udało się zachować identyfikacji {standard}, więc plik nie deklaruje już zgodności z {standard}.
+	Its {standard} identification was written back on its own.	Sama identyfikacja {standard} została zapisana z powrotem.
+	Left margin	Margines lewy
+	Limit characters:	Limit znaków:
+	Line Style	Styl linii
+	Line Thickness	Grubość linii
+	Line ending {n}	Zakończenie linii {n}
+	Line width	Szerokość linii
+	Link Type	Typ łącza
+	Mark the selected text instead	Zamiast tego oznacz zaznaczony tekst
+	Marked content	Zawartość oznaczona
+	Measure diameter	Zmierz średnicę
+	Measure radius	Zmierz promień
+	Measuring…	Mierzenie…
+	Metres	Metry
+	Millimetres	Milimetry
+	Modes	Tryby
+	Move to another group	Przenieś do innej grupy
+	My stamps	Moje stemple
+	New group	Nowa grupa
+	New tab in group	Nowa karta w grupie
+	No free file name for {name}	Brak wolnej nazwy pliku dla {name}
+	Nothing was numbered: {reason}	Niczego nie ponumerowano: {reason}
+	Numbered copies are written; the original files are not changed.	Zapisywane są ponumerowane kopie; oryginalne pliki pozostają bez zmian.
+	OCR options	Opcje OCR
+	Only text fields and check boxes with one export value can be copied into a grid	Do siatki można skopiować tylko pola tekstowe i pola wyboru z jedną wartością eksportową
+	Operation:	Działanie:
+	Optimizing	Optymalizowanie
+	Original: {n} pages. Replacement: pages {a} to {b} of {m}.	Oryginał: {n} str. Zamiennik: strony od {a} do {b} z {m}.
+	Overlay text source	Źródło tekstu nakładanego
+	PDF/A and PDF/UA	PDF/A i PDF/UA
+	PDF/A problems	Problemy PDF/A
+	Page actions	Akcje strony
+	Page content	Zawartość strony
