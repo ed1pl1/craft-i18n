@@ -3947,7 +3947,6 @@ document scrollbar width	Wide	Szeroki
 	Figure	Ilustracja
 	Files, numbered in this order	Pliki numerowane w tej kolejności
 	Form mode	Tryb formularza
-	Fraction	Ułamek
 	From page	Od strony
 	Full screen mode with menu bar	Tryb pełnoekranowy z paskiem menu
 	Grey	Szary
@@ -3996,3 +3995,42 @@ document scrollbar width	Wide	Szeroki
 	PDF/A problems	Problemy PDF/A
 	Page actions	Akcje strony
 	Page content	Zawartość strony
+	Page length	Długość na stronie
+	Page navigation controls	Przyciski nawigacji po stronach
+	Page navigation controls moved to the rail	Przyciski nawigacji po stronach przeniesiono na pasek nawigacji
+	Page navigation controls moved to the top bar	Przyciski nawigacji po stronach przeniesiono na pasek u góry
+	Page number format	Format numeru strony
+	Page {pages}	Strona {pages}
+	Page {page}: {reading} {label}	Strona {page}: {reading} {label}
+	Page {page}: {reason}	Strona {page}: {reason}
+	Page {page}: {what}.	Strona {page}: {what}.
+	Pages to read	Strony do rozpoznania
+	Pages {pages}	Strony {pages}
+	Picture	Obraz
+	Pictures	Obrazy
+	Pin tab	Przypnij kartę
+	Real distance	Rzeczywista odległość
+	Recognizing text	Rozpoznawanie tekstu
+	Redacted area	Obszar utajniony
+	Remove from group	Usuń z grupy
+	Replace it	Zastąp je
+	Replaces this header and footer, and no other.	Zastępuje ten nagłówek i stopkę, i żadne inne.
+	Right margin	Margines prawy
+	Rule	Reguła
+	Rules	Reguły
+	Save changes to “{name}” before quitting?	Zapisać zmiany w „{name}” przed zakończeniem?
+	Save copies	Zapisz kopie
+	Saved measurements: {n}	Zapisane pomiary: {n}
+	Saved signatures	Zapisane podpisy
+	Search for	Szukaj
+	Select one field to copy it into a grid	Zaznacz jedno pole, aby skopiować je do siatki
+	Select the text it should mark first	Najpierw zaznacz tekst, który ma oznaczać
+	Selected link	Zaznaczone łącze
+	Selected object	Zaznaczony obiekt
+	Selected objects	Zaznaczone obiekty
+	Signature actions	Akcje podpisu
+	Signature photo	Zdjęcie podpisu
+	Signature preview	Podgląd podpisu
+	Snap	Przyciąganie
+	Snap to grid	Przyciągaj do siatki
+	Snapshot area	Obszar migawki
