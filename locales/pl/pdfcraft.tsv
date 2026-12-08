@@ -4030,4 +4030,6 @@ document scrollbar width	Wide	Szeroki
 	the range selects more than {limit} pages	zakres obejmuje więcej niż {limit} stron
 	thick	gruba
 	{n} lines	wiersze: {n}
+@plural	Cleaned up the scan on {n} page.|Cleaned up the scans on {n} pages.	Oczyszczono skan na {n} stronie.|Oczyszczono skany na {n} stronach.|Oczyszczono skany na {n} stronach.
 @plural	{n} image was left as it was (page {p}: {why}).|{n} images were left as they were (page {p}: {why}, …).	{n} obraz pozostawiono bez zmian (strona {p}: {why}).|{n} obrazy pozostawiono bez zmian (strona {p}: {why}, …).|{n} obrazów pozostawiono bez zmian (strona {p}: {why}, …).
+@plural	{n} page is not a scan.|{n} pages are not scans.	{n} strona nie jest skanem.|{n} strony nie są skanami.|{n} stron nie jest skanami.
